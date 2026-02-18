@@ -1,2 +1,0 @@
-[console_scripts]
-drupal-sa-triage = drupal_sa_triage.cli:main
