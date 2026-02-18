@@ -1,0 +1,8 @@
+---
+description: Commit message policy
+alwaysApply: true
+---
+
+- Do not mention Cursor, AI assistant, or automation in commit subjects or bodies.
+- Do not add Co-authored-by trailers for AI tools.
+- Use neutral, descriptive commit messages.
